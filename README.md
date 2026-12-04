@@ -1,6 +1,6 @@
 ## Hi there 👋, I'm Fredi
 
-I'm a Brazilian/Australian developer based in Queensland, Australia.
+I'm a Brazilian/Australian Software Engineer based in Queensland, Australia.
 
 ## Where to find me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fredimachado-informational)](https://www.linkedin.com/in/fredimachado/)
